@@ -1,5 +1,7 @@
 # Skills
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 面向 Codex、Claude Code 和其他编程智能体的本地 skill 集合。每个子目录都是一个可以独立加载的 skill，使用时直接读取对应目录中的 `SKILL.md`。
 
 ## 内容
@@ -90,8 +92,8 @@ python3 project-maintenance/scripts/maintenance_state.py check --root <project-r
 
 ## 来源与许可
 
-本仓库不对所有目录声明统一许可证。请按照每个 skill 自带的许可证和来源说明使用：
+除下方明确保留上游或独立许可证的目录外，本仓库中的原创内容采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 许可，详见 [LICENSE](LICENSE)：
 
 - `codemap/` 保留上游 MIT 许可证文件。
 - `the missing semester/` 中的资料保留 MIT The Missing Semester 的 CC BY-NC-SA 4.0 改编说明和链接。
-- 其他目录的许可范围以其自身文件和来源约定为准；没有单独许可声明时，不要推断为可任意再授权。
+- 其他带有独立许可声明或上游来源的目录（如 `toy/`）以其自身文件和来源约定为准。
